@@ -1,0 +1,264 @@
+/* === GLOBAL === */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: #ff66b3;
+    color: white;
+    overflow-x: hidden;
+}
+
+
+/* === HEADER === */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 80px;
+}
+
+.logo img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    position: relative;
+    padding-bottom: 5px;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 3px;
+    background: white;
+    transition: 0.3s;
+}
+
+nav a:hover::after,
+nav a.active::after {
+    width: 100%;
+}
+
+
+/* === HERO / HOME === */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 100px;
+    min-height: 80vh;
+}
+
+.hero-text {
+    max-width: 50%;
+}
+
+.hero-text h3 {
+    font-size: 20px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero-text h1 {
+    font-size: 70px;
+    line-height: 1.1;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    color: #fff3fa;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.hero-text .btn {
+    display: inline-block;
+    background: white;
+    color: #ff66b3;
+    padding: 12px 35px;
+    border-radius: 10px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.hero-text .btn:hover {
+    background: #ff99d6;
+    color: white;
+}
+
+.hero-img {
+    width: 350px;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-img img {
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid white;
+    box-shadow: 0 0 40px rgba(255, 255, 255, 0.3);
+}
+
+
+/* === ABOUT === */
+
+.about {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 100px;
+    background: rgb(201, 63, 132);
+    color: #333;
+}
+
+.about img {
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 0 25px rgba(255, 102, 179, 0.3);
+}
+
+.about-text {
+    max-width: 50%;
+}
+
+.about-text h1 {
+    color: #ff66b3;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+
+
+/* === SKILLS === */
+
+.skills {
+    background: white;
+    color: #333;
+    text-align: center;
+    padding: 80px 100px;
+}
+
+.skills h1 {
+    color: #ff66b3;
+    margin-bottom: 40px;
+}
+
+.skill-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.skill-item {
+    background: #ffe6f0;
+    padding: 25px;
+    border-radius: 14px;
+    width: 250px;
+    box-shadow: 0 5px 15px rgba(255, 102, 179, 0.2);
+}
+
+
+/* === WORKS === */
+
+.works {
+    background: white;
+    color: #333;
+    padding: 80px 100px;
+    text-align: center;
+}
+
+.works h1 {
+    color: #ff66b3;
+    margin-bottom: 40px;
+}
+
+.work-item {
+    background: #dc62a3;
+    padding: 20px;
+    border-radius: 14px;
+    margin: 15px auto;
+    max-width: 700px;
+    box-shadow: 0 5px 15px rgba(255, 102, 179, 0.2);
+}
+
+
+/* === CONTACT === */
+
+.contact {
+    background: white;
+    color: #333;
+    text-align: center;
+    padding: 80px 100px;
+}
+
+.contact h1 {
+    color: #ff66b3;
+    margin-bottom: 20px;
+}
+
+
+/* === RESPONSIVE === */
+
+@media (max-width: 900px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 40px;
+    }
+    .hero-text {
+        max-width: 100%;
+    }
+    .about {
+        flex-direction: column;
+        padding: 40px;
+        text-align: center;
+    }
+    .about img {
+        width: 300px;
+        height: 300px;
+    }
+    .skill-list {
+        flex-direction: column;
+        align-items: center;
+    }
+}
